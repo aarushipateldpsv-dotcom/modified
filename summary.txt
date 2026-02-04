@@ -1,0 +1,5 @@
+Signup Count: 0
+Login Count: 1
+Logout Count: 0
+Purchase Count: 0
+Profile Update Count: 0
